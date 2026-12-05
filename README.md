@@ -139,7 +139,6 @@ Credentials, OAuth delegation and agent identity.
 - [Composio](https://composio.dev) - Managed OAuth and tool execution for agents across 1,500+ toolkits, with MCP support. Free Hobby plan, hard-capped with no overage. Composio-managed OAuth apps count for a smaller share of the free calls. Setup: no card, human once (sign up in dashboard).
 - [Descope](https://www.descope.com) - Authentication service with Outbound Apps for third-party tokens, MCP auth and agent token exchange. Free plan with no overages. Audit retention is one week. Setup: card not stated, human step not stated.
 - [Nango](https://www.nango.dev) - Hosted OAuth and API-auth layer that stores connection credentials and syncs data for agent tools. Free plan, hard-capped at 10 connections. Self-hosting is an Enterprise feature. Setup: card not stated, human once (sign up, copy API key).
-- [Pipedream Connect](https://pipedream.com/connect) - Managed auth for 3,000+ APIs, with MCP servers and a proxy. Free plan for development only. Serving external users needs a paid plan. Setup: no card, human step not stated.
 
 ## Data and Retrieval
 
