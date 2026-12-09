@@ -53,6 +53,7 @@ Email, phone and meeting presence for agents that need their own address.
 ## Web Access
 
 Browsers, search and scraping built for agents.
+- [AdsCrawl](https://www.adscrawl.net/) - Browser workflows via rendered-content endpoints and stateful remote Chromium sessions, with HTML or Markdown extraction, screenshots, structured extraction and CDP. Free plan includes a one-time 500-credit grant, and paid plans start at $9 per month. Free accounts can use short CDP sessions, but starting a persistent Cloud Browser requires a paid plan. Setup: card not stated, human once (sign up in dashboard and create an API key).
 
 - [Browserbase](https://www.browserbase.com) - Cloud headless browsers via API, plus Search and Fetch endpoints. Free plan. The free plan has no captcha solving or stealth mode. Setup: card not stated, human once (sign up in dashboard).
 - [Browserless](https://www.browserless.io) - Hosted headless Chrome, WebKit and Firefox over WebSocket and REST. Free plan. Billed in units, and a captcha solve costs 10 units. Setup: card not stated, human once (sign up in dashboard).
