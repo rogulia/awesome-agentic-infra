@@ -49,6 +49,7 @@ Email, phone and meeting presence for agents that need their own address.
 - [Inkbox](https://www.inkbox.ai/) - Agent identity with email inbox, iMessage, optional phone number and a public URL; the agent can sign itself up by API. Free plan, with phone and SMS on paid plans. Until a human verifies by email code, the agent can email only its owner. Setup: card not stated, human once (verify email 6-digit code).
 - [MailSlurp](https://www.mailslurp.com/) - Email API that creates inboxes on demand for testing and automation. Free plan. A testing tool, not agent-specific, and the free plan has no custom domains. Setup: card not stated, human step not stated.
 - [Resend Inboxes](https://resend.com/products/inboxes) - Inboxes that send and receive on your domain, managed through an API, CLI or MCP server, with a built-in triage agent. Free tier with 3 inboxes, then $1 per extra inbox. Announced 22 October 2026; the built-in agent only drafts replies and never sends them. Setup: no card, human once (create a Resend account and API key).
+- [Runearc](https://runearc.com/) - Create inboxes and send, receive and wait for matching emails through a REST API or hosted MCP server. Free plan with three inboxes and three custom domains; paid plans increase capacity. Free mail counts sends and receipts toward 3,000 emails per month and 100 per day. Setup: no card, human once (sign up in dashboard and create API key).
 
 ## Web Access
 
