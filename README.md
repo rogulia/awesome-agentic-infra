@@ -141,6 +141,7 @@ Credentials, OAuth delegation and agent identity.
 - [Composio](https://composio.dev) - Managed OAuth and tool execution for agents across 1,500+ toolkits, with MCP support. Free Hobby plan, hard-capped with no overage. Composio-managed OAuth apps count for a smaller share of the free calls. Setup: no card, human once (sign up in dashboard).
 - [Descope](https://www.descope.com) - Authentication service with Outbound Apps for third-party tokens, MCP auth and agent token exchange. Free plan with no overages. Audit retention is one week. Setup: card not stated, human step not stated.
 - [Nango](https://www.nango.dev) - Hosted OAuth and API-auth layer that stores connection credentials and syncs data for agent tools. Free plan, hard-capped at 10 connections. Self-hosting is an Enterprise feature. Setup: card not stated, human once (sign up, copy API key).
+- [trstctl](https://github.com/ctlplne/trstctl) - Issues short-lived credentials to attested agents through an API. Free self-hosted core with paid editions. An operator must configure the broker and its policy first. Setup: card not stated, human once (configure the broker and policy).
 
 ## Data and Retrieval
 
