@@ -79,6 +79,7 @@ Wallets and payment rails that an agent can operate within limits.
 - [Crossmint](https://www.crossmint.com/solutions/ai-agents) - Wallet API for agents with API-created wallets and a Policy Engine. Free monthly wallet allowance. Agentic Cards pricing is not published, and card use needs sales-gated access. Setup: card not stated, human once (sign up in console, create API key).
 - [Nevermined](https://nevermined.ai/pricing) - Payment layer where agents buy services within spend mandates and sellers charge per call, via MCP server, SDK or API. Free tier for one developer, and sellers pay a settlement fee. The free tier is single-user. Setup: card not stated, human once (sign up in dashboard, get API key).
 - [Privy](https://www.privy.io/) - Wallet infrastructure with an API, also usable as an AgentKit wallet provider. Free for small user counts. Signup is through a dashboard, and no separate agent pricing is published. Setup: card not stated, human once (sign up in dashboard, copy app secret).
+- [Sato Agent](https://github.com/satohubai/sato-agent) - Local CLI and MCP server for paying x402 APIs in USDC with optional spending limits. MIT licence, plus service prices and applicable network fees. Callers sharing a folder share its spending authority. Setup: no card, human once (configure and fund a wallet and enable payment automation).
 
 ## Memory
 
